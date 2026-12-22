@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "citation-share-mcp"
+abstract: "MCP server, CLI and GitHub Action for AI citation eligibility and Citation Share measurement."
+type: software
+authors:
+  - family-names: Dantas
+    given-names: Camillo
+    website: "https://camillodantas.com"
+repository-code: "https://github.com/camillodantas/citation-share-mcp"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-22

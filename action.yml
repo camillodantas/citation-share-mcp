@@ -1,0 +1,24 @@
+name: "AI Citation Eligibility Check"
+description: "Fail CI when robots.txt blocks AI search bots; audit llms.txt and JSON-LD. By Camillo Dantas."
+author: "Camillo Dantas"
+inputs:
+  url:
+    description: "Public site URL to audit"
+    required: true
+  fail-on-blocked-search-bots:
+    description: "Fail when AI search bots are blocked in robots.txt"
+    required: false
+    default: "false"
+runs:
+  using: "composite"
+  steps:
+    - shell: bash
+      run: |
+        if [ "${{ inputs.fail-on-blocked-search-bots }}" = "true" ]; then
+          python3 "${{ github.action_path }}/scripts/audit_cli.py" "${{ inputs.url }}" --fail-on-blocked-search-bots
+        else
+          python3 "${{ github.action_path }}/scripts/audit_cli.py" "${{ inputs.url }}"
+        fi
+branding:
+  icon: "search"
+  color: "gray-dark"
