@@ -72,4 +72,5 @@ Servidor MCP gratuito, sin clave de API: audita si los robots de búsqueda con I
 python3 -m unittest discover -s tests -v   # zero dependencies, Python 3.10+
 ```
 
-MIT © Camillo Dantas. Issues and PRs welcome — especially new AI crawler user-agents with a primary source.
+Issues and PRs welcome — especially new AI crawler user-agents with a primary source.
+Proprietary — © 2026 Camillo Dantas. All rights reserved. See LICENSE; use requires prior written permission.
